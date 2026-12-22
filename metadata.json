@@ -1,0 +1,6 @@
+{
+  "name": "PodScribe SEO",
+  "description": "Transform your podcasts into high-ranking, SEO-optimized blog posts using AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
